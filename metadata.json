@@ -1,0 +1,6 @@
+{
+  "name": "PROJAPOTI TELECOM",
+  "description": "Full-Stack E-Commerce Mobile App & Admin Studio for Mobile Phone & Accessories Shop",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
